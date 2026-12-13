@@ -1,1 +1,19 @@
-/* Add CSS Styling */
+.impares {
+	background-color: #ffabab;
+	font-family: 'Verdana', 'DejaVu Sans', sans-serif;
+}
+
+#segundo {
+	color: #0000ff;
+	font-size: 36px;
+}
+
+.tercero {
+	font-size: 24px;
+}
+
+#cuarto {
+	background-color: #89ff89;
+	font-size: 24px;
+	font-weight: 700;
+}
